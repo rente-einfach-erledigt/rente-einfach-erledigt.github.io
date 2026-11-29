@@ -1,0 +1,45 @@
+{
+ "zielgruppe": "einsteiger",
+ "wort": "START",
+ "scenes": [
+  {
+   "type": "hook",
+   "kick": "07:12 · DEIN VORSPRUNG",
+   "text": "Gehalt ist da.\n*Erst mal 50 €\nfür mich.*"
+  },
+  {
+   "type": "counter",
+   "label": "Grundzulage ab 2027",
+   "pre": "bis zu",
+   "value": 240,
+   "unit": "€",
+   "sub": "im Jahr bei 50 € im Monat"
+  },
+  {
+   "type": "text",
+   "kick": "07:13 · GERECHNET",
+   "text": "Ausgerechnet:\nDas kommt ab\nJanuar dazu.\n*Hat 30 Sekunden\ngedauert.*"
+  },
+  {
+   "type": "persona",
+   "name": "Can",
+   "alter": 22,
+   "kinder": [],
+   "beitrag": 50,
+   "rente": 67,
+   "job": "Elektroniker, 1. Gesellenjahr",
+   "figur": {
+    "haut": "braun",
+    "haar": "kurz",
+    "haarfarbe": "schwarz",
+    "kleidung": "blau",
+    "bart": "kurz"
+   }
+  },
+  {
+   "type": "cta",
+   "kick": "SICHERE DIR DEN VORSPRUNG",
+   "text": "Im Januar\nsuchen alle.\n*Du bist schon\nstartklar.*"
+  }
+ ]
+}

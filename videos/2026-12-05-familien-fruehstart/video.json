@@ -1,0 +1,55 @@
+{
+ "zielgruppe": "familien",
+ "wort": "KIND",
+ "scenes": [
+  {
+   "type": "hook",
+   "kick": "FAMILIEN · DEIN VORSPRUNG",
+   "text": "Dein Kind\nwird 6?\n*Der Staat\nzahlt 10 €\nim Monat ein.*"
+  },
+  {
+   "type": "counter",
+   "label": "Frühstartrente",
+   "pre": "bis zu",
+   "value": 1440,
+   "unit": "€",
+   "sub": "pro Kind · ab Jahrgang 2020"
+  },
+  {
+   "type": "persona",
+   "name": "Nadine",
+   "alter": 36,
+   "kinder": [
+    5
+   ],
+   "beitrag": 50,
+   "rente": 67,
+   "job": "Zahnmed. Fachangestellte, 1 Kind",
+   "figur": {
+    "haut": "mittel",
+    "haar": "zopf",
+    "haarfarbe": "rot",
+    "kleidung": "gruen",
+    "ohrringe": true,
+    "kinder": [
+     {
+      "haut": "mittel",
+      "haar": "locken",
+      "haarfarbe": "rot",
+      "kleidung": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "type": "myth",
+   "myth": "Frühstartrente da? Dann brauche ich keine Kinderzulage.",
+   "fact": "Das sind zwei Dinge.\nKinderzulage gibt es\nab 2027 im Depot\nder Eltern: bis zu\n300 € pro Kind/Jahr."
+  },
+  {
+   "type": "cta",
+   "kick": "SICHERE DIR DEN VORSPRUNG",
+   "text": "Im Januar startklar.\n*Für dich und\ndein Kind.*"
+  }
+ ]
+}

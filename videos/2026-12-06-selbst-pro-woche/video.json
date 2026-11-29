@@ -1,0 +1,52 @@
+{
+ "zielgruppe": "selbststaendige",
+ "wort": "SELBST",
+ "scenes": [
+  {
+   "type": "hook",
+   "kick": "SELBSTSTÄNDIG · DEIN VORSPRUNG",
+   "text": "Zulage bis\nzu 540 €?\n*Rund 35 €\npro Woche.*"
+  },
+  {
+   "type": "text",
+   "kick": "DIE RECHNUNG",
+   "text": "150 € im Monat\n= 1.800 € im Jahr\n= *rund 35 €\npro Woche.*"
+  },
+  {
+   "type": "bars",
+   "title": "2027 · 150 € im Monat",
+   "items": [
+    {
+     "label": "Du zahlst",
+     "value": 1800
+    },
+    {
+     "label": "Staat legt drauf",
+     "value": 540,
+     "gold": true
+    }
+   ]
+  },
+  {
+   "type": "persona",
+   "name": "Marlene",
+   "alter": 44,
+   "kinder": [],
+   "beitrag": 150,
+   "rente": 67,
+   "job": "Selbstständige Gärtnerin",
+   "figur": {
+    "haut": "hell",
+    "haar": "dutt",
+    "haarfarbe": "blond",
+    "kleidung": "#6B8E3A",
+    "brille": false
+   }
+  },
+  {
+   "type": "cta",
+   "kick": "SICHERE DIR DEN VORSPRUNG",
+   "text": "Ab 2027 erstmals gefördert.\n*Im Januar schon startklar.*"
+  }
+ ]
+}

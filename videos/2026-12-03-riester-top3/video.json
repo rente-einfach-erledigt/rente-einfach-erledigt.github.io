@@ -1,0 +1,58 @@
+{
+ "zielgruppe": "riester",
+ "wort": "RIESTER",
+ "scenes": [
+  {
+   "type": "hook",
+   "kick": "RIESTER 40+ · DEIN VORSPRUNG",
+   "text": "3 Dinge ändern sich\n2027 für dich.\n*Nr. 1 ist die größte.*"
+  },
+  {
+   "type": "list",
+   "title": "Neu ab 2027",
+   "dur": 6.0,
+   "items": [
+    "3 · Kostendeckel: max. 1 %\nim Standarddepot",
+    "2 · Förderung bleibt\nbeim Wechsel",
+    "1 · Grundzulage\nbis zu 540 € statt 175 €"
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Grundzulage im Jahr",
+   "items": [
+    {
+     "label": "Riester heute (max.)",
+     "value": 175
+    },
+    {
+     "label": "Ab 2027 bis zu",
+     "value": 540,
+     "gold": true
+    }
+   ]
+  },
+  {
+   "type": "persona",
+   "name": "Thomas",
+   "alter": 53,
+   "kinder": [],
+   "beitrag": 110,
+   "rente": 67,
+   "job": "Fachlagerist, Riester seit 2008",
+   "figur": {
+    "haut": "hell",
+    "haar": "glatze",
+    "haarfarbe": "grau",
+    "kleidung": "grau",
+    "bart": "voll",
+    "brille": true
+   }
+  },
+  {
+   "type": "cta",
+   "kick": "SICHERE DIR DEN VORSPRUNG",
+   "text": "Wechsel in Ruhe vorbereiten –\n*vor dem Januar-Ansturm.*"
+  }
+ ]
+}
