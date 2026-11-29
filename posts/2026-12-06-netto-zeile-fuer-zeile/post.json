@@ -6,7 +6,7 @@
       "head": "Netto. Zeile für Zeile.",
       "body": "Beispiel Emil, 21, Azubi. Wer jetzt plant, ist im Januar startklar.",
       "swipe": true,
-      "theme": "gruen"
+      "theme": "creme"
     },
     {
       "kick": "Beispiel · So verteilt Emil",
@@ -49,7 +49,7 @@
       "big": "START",
       "cta": true,
       "body": "und du bekommst den Link per DM.",
-      "theme": "gruen"
+      "theme": "creme"
     }
   ]
 }
