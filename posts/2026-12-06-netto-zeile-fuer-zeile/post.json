@@ -1,0 +1,55 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung · 4/4",
+      "big": "1.150 €",
+      "head": "Netto. Zeile für Zeile.",
+      "body": "Beispiel Emil, 21, Azubi. Wer jetzt plant, ist im Januar startklar.",
+      "swipe": true,
+      "theme": "gruen"
+    },
+    {
+      "kick": "Beispiel · So verteilt Emil",
+      "body": "Miete WG: 450 €\nEssen: 250 €\nHandy + Abos: 50 €\nBus + Bahn: 60 €\nFreizeit + Rücklage: 310 €\nAltersvorsorgedepot: 30 €"
+    },
+    {
+      "kick": "Ab 2027 legt der Staat drauf",
+      "big": "bis zu 180 €",
+      "body": "Grundzulage im Jahr bei 30 € im Monat."
+    },
+    {
+      "kick": "Unter 25?",
+      "big": "+ 200 €",
+      "body": "Einmaliger Einsteiger-Bonus – wenn du zu Beginn des Beitragsjahres noch nicht 25 bist."
+    },
+    {
+      "persona": {
+        "name": "Emil",
+        "alter": 21,
+        "kinder": [],
+        "beitrag": 30,
+        "rente": 67,
+        "job": "Azubi Elektroniker",
+        "figur": {
+          "haut": "mittel",
+          "haar": "seitenscheitel",
+          "haarfarbe": "braun",
+          "kleidung": "petrol"
+        }
+      }
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "START",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "gruen"
+    }
+  ]
+}

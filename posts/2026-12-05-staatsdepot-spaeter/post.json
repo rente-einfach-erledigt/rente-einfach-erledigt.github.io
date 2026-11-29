@@ -1,0 +1,44 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung · 3/4",
+      "head": "Staatsdepot kommt später. Der Januar-Start bleibt.",
+      "body": "Riester-Sparer, die das wissen, sind im Januar startklar.",
+      "swipe": true,
+      "theme": "gold"
+    },
+    {
+      "kick": "Laut Finanzministerium",
+      "head": "Das staatliche Angebot kommt später.",
+      "body": "Berichten zufolge frühestens im Sommer 2027 – die Verordnung dauert länger."
+    },
+    {
+      "kick": "Bleibt",
+      "head": "Zertifizierte Depots starten am 01.01.2027.",
+      "body": "Von Banken, Fondsgesellschaften und Versicherern – wie geplant."
+    },
+    {
+      "kick": "Für Riester-Sparer",
+      "head": "Dein Vertrag darf weiterlaufen.",
+      "body": "Oder du wechselst ins Altersvorsorgedepot, ohne bisherige Zulagen zurückzuzahlen. Kündigen kann Förderung kosten."
+    },
+    {
+      "kick": "Beide Seiten",
+      "head": "Lieber auf das Staatsdepot warten? Geht auch.",
+      "body": "Gefördert wird ab 2027 jeder zertifizierte Vertrag – bis zu 540 € Grundzulage im Jahr."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "RIESTER",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "gold"
+    }
+  ]
+}

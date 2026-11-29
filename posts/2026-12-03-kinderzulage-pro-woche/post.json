@@ -1,0 +1,66 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung · 1/4",
+      "head": "Volle Kinderzulage? Unter 6 € pro Woche.",
+      "body": "Familien, die das jetzt wissen, sind im Januar startklar.",
+      "swipe": true,
+      "theme": "gruen"
+    },
+    {
+      "kick": "Die Regel ab 2027",
+      "big": "bis zu 300 €",
+      "body": "Kinderzulage pro Kind und Jahr im Altersvorsorgedepot."
+    },
+    {
+      "kick": "Voll ab",
+      "head": "25 € im Monat eigener Beitrag.",
+      "body": "Das sind 300 € im Jahr.\nGeteilt durch 52 Wochen: ≈ 5,77 € pro Woche."
+    },
+    {
+      "persona": {
+        "name": "Miriam",
+        "alter": 33,
+        "kinder": [
+          2
+        ],
+        "beitrag": 25,
+        "rente": 67,
+        "job": "Zahnmedizinische Fachangestellte",
+        "figur": {
+          "haut": "dunkel",
+          "haar": "locken",
+          "haarfarbe": "schwarz",
+          "kleidung": "gold",
+          "ohrringe": true,
+          "kinder": [
+            {
+              "haut": "dunkel",
+              "haar": "locken",
+              "haarfarbe": "schwarz",
+              "kleidung": "gruen"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kick": "Gut zu wissen",
+      "head": "Unter 120 € im Jahr gibt es keine Zulage.",
+      "body": "Das ist der Mindestbeitrag. 25 € im Monat liegen klar darüber."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "KIND",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "gruen"
+    }
+  ]
+}

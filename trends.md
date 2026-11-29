@@ -76,6 +76,9 @@ Status je Trend: neu → im Test → behalten | verworfen (entscheidet der Auswe
 
 ## Tests dieser und letzter Woche
 (Format: Datum – Beitrag-ID – Trend – Kanal – Ergebnis gegenüber Durchschnitt)
+- 2026-12-03 – 2026-12-03-kinderzulage-pro-woche – T30 Wochenbeträge (Karussell) – geplant – offen
+- 2026-12-05 – 2026-12-05-staatsdepot-spaeter – T29 Staatsdepot später (Karussell) – geplant – offen
+- 2026-12-06 – 2026-12-06-netto-zeile-fuer-zeile – T28 Netto Zeile für Zeile (Karussell) – geplant – offen
 - 2026-11-17 – 2026-11-17-selbst-2240 – T19 Zeitstempel-Kaltstart (Video, Patrick) – alle 4 Kanäle – TikTok 727 (≈ 3,8× Schnitt), Facebook 242 (Top 7 Tage) – klar über Schnitt
 - 2026-11-17 – 2026-11-17-geht-beides-geschenke – T22 „Geht beides“ (Karussell) – alle 4 Kanäle – TikTok 42 (≈ 0,2× Schnitt), Threads 21, Facebook/Instagram ohne Zahl – unter Schnitt
 - 2026-11-18 – 2026-11-18-rechnungen-selbst – T20 „Manche Rechnungen sind nicht verhandelbar“ (Karussell) – alle 4 Kanäle – TikTok 261 (≈ 1,4× Schnitt), Threads 5, Facebook/Instagram ohne Zahl – leicht über Schnitt (nur TikTok)

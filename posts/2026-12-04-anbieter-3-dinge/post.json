@@ -1,0 +1,44 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung · 2/4",
+      "head": "Anbieter vergleichen? Auf 3 Dinge kommt es an.",
+      "body": "Wer jetzt vergleicht, ist im Januar startklar.",
+      "swipe": true,
+      "theme": "creme"
+    },
+    {
+      "kick": "1 · Kosten",
+      "head": "Standarddepot: höchstens 1 % Effektivkosten im Jahr.",
+      "body": "Das ist der gesetzliche Deckel. Viele Angebote liegen darunter."
+    },
+    {
+      "kick": "2 · Förderung",
+      "head": "Nur zertifizierte Verträge bekommen Zulagen.",
+      "body": "Ab 2027 bis zu 540 € Grundzulage und bis zu 300 € pro Kind im Jahr."
+    },
+    {
+      "kick": "3 · Riester-Übertrag",
+      "head": "Nimmt der Anbieter dein Riester-Guthaben an?",
+      "body": "Ein Wechsel ist möglich, ohne bisherige Zulagen zurückzuzahlen. Frag nach den Wechselkosten."
+    },
+    {
+      "kick": "Gut zu wissen",
+      "head": "Nicht nur der Preis zählt.",
+      "body": "Auch: Welche Fonds gibt es? Ab welchem Betrag läuft der Sparplan? Wie einfach ist der Start?"
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "DEPOT",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "creme"
+    }
+  ]
+}
