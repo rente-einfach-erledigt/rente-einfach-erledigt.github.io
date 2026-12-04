@@ -67,6 +67,12 @@ Der Wochen-Agent liest sie, bevor er neue Posts plant.
 - 2026-12-06 – Video – Selbstständige – Marlene, 44, selbstständige Gärtnerin, 150 € (hook + text-Rechnung + bars + persona, Trend-Test T30) – Hook: „Zulage bis zu 540 €? Rund 35 € pro Woche.“ (überraschende Zahl) – SELBST
 
 ## Erkenntnisse
+### Woche bis 2026-12-04
+- Keine Auswertung möglich: iHatePosting ist abgemeldet (seit ca. 26.11.) – keine Reichweite, Follower oder Post-Zahlen. Letzte belastbare Zahlen bleiben Stand 23.11. (trends.md „Eigene Zahlen“).
+- Weiter machen (gilt bis neue Zahlen da sind): Persona-/Anlass-Video mit Zahl-Hook (T8) bleibt Standard in allen 4 Zielgruppen.
+- Die Test-Beiträge dieser Woche (T19 Can 01.12., T27 Thomas 03.12., T25 Nadine 05.12., T30 Marlene 06.12.) stehen in der Freigabe-Datenbank noch auf „offen“ – nicht veröffentlicht, daher kein Test-Ergebnis.
+- Lassen: Keine neuen Tests mehr einplanen, solange die offenen nicht gepostet sind – erst den Stau abbauen.
+- Neun Beiträge vom 25.11.–02.12. stehen auf „geplant“ ohne Veröffentlichungs-Bestätigung; ob sie live gingen, ist ohne iHatePosting nicht prüfbar.
 - 2026-12-03 (Trend-Agent, Quelle Finanztip-Umfrage über AFP/Yahoo Finanzen, Stand 27.11.2026): Helvetia lässt den Abschluss eines Altersvorsorgedepots laut Finanztip nur bis 59 Jahre zu, dazu mind. 10 Jahre bis Auszahlungsbeginn (Axa bis 62; manche Broker ohne Grenze). Betrifft Riester-50+-Beiträge mit unserer Strecke – von Felix/Helvetia bestätigen lassen, bevor eine Altersgrenze in einem Post steht. Link: https://de.finance.yahoo.com/nachrichten/finanztip-anbieter-schlie%C3%9Fen-%C3%A4ltere-sparer-050118800.html
 - 2026-11-08 (Video-Agent, Quelle finanztip 26.10.2026): Helvetia verfolgt die angekündigte Brückenlösung zum AV-Depot laut eigener Aussage NICHT weiter („Die ursprünglich vorgesehene Brückenlösung werden wir daher nicht weiterverfolgen“). BaFin: Verträge nach den neuen Regeln erst ab 2027. Die Notiz vom 21.10. (Brückenprodukte wechseln automatisch) ist damit überholt – Vorsprung-Texte bis zur Klärung nur als „informiert/startklar“ formulieren, nicht als „Depot schon jetzt abschließen“.
 - 2026-10-21 (SEO-Agent, Quelle cash-online 09.10.2026): Helvetia startet vor dem AVD-Start eine Investmentplattform mit Oddo BHF und Xaver; vor dem Start abgeschlossene „Brückenprodukte“ wechseln am 01.01.2027 automatisch ins regulierte Format. Zusätzlich plant Helvetia zum Start eine fondsgebundene Rentenversicherung.

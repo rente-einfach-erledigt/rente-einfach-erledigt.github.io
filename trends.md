@@ -60,6 +60,7 @@ Status je Trend: neu → im Test → behalten | verworfen (entscheidet der Auswe
 - **Zielgruppe:** Familien, Einsteiger unter 25. **Grenzen:** Figur immer als Beispielfigur, Zahlen rechnet video.py, ohne Kursentwicklung.
 
 ### Eigene Zahlen (Stand 23.11.2026, iHatePosting 7 + 30 Tage)
+- 04.12.2026 (Auswertungs-Agent): keine neuen Zahlen – iHatePosting weiter abgemeldet. Keine Trend-Test-Entscheidung möglich.
 - 03.12.2026: keine neuen Zahlen – iHatePosting weiter abgemeldet (8. Tag, muss neu verbunden werden). Kein neuer „Eigener Gewinner“ ermittelbar.
 - 30.11.2026: wieder keine neuen Zahlen – iHatePosting für den Trend-Agenten nicht verbunden (Neu-Anmeldung nötig, 5. Tag). Kein neuer „Eigener Gewinner“ ermittelbar.
 - 26.11.2026: keine neuen Zahlen – iHatePosting war für den Trend-Agenten nicht erreichbar (Verbindung muss neu angemeldet werden). Kein neuer „Eigener Gewinner“ ermittelbar.
@@ -69,7 +70,7 @@ Status je Trend: neu → im Test → behalten | verworfen (entscheidet der Auswe
 
 ## Tests dieser und letzter Woche
 (Format: Datum – Beitrag-ID – Trend – Kanal – Ergebnis gegenüber Durchschnitt)
-- 2026-12-01 bis 06.12. eingeplant (laut lernen.md, Video-Agent): 01.12. T19 Zeitstempel (Can, 2. Test) · 03.12. T27 Rangliste (Thomas) · 05.12. T25 Alter/Frühstartrente (Nadine) · 06.12. T30 Wochenbeträge (Marlene) – Ergebnis offen
+- 2026-12-01 bis 06.12. eingeplant (laut lernen.md, Video-Agent): 01.12. T19 Zeitstempel (Can, 2. Test) · 03.12. T27 Rangliste (Thomas) · 05.12. T25 Alter/Frühstartrente (Nadine) · 06.12. T30 Wochenbeträge (Marlene) – Ergebnis offen. Auswertung 04.12.: alle 4 in der Freigabe-Datenbank noch „offen“ (nicht veröffentlicht), iHatePosting abgemeldet → kein Urteil, Status unverändert.
 - 2026-11-17 – 2026-11-17-selbst-2240 – T19 Zeitstempel-Kaltstart (Video, Patrick) – alle 4 Kanäle – TikTok 727 (≈ 3,8× Schnitt), Facebook 242 (Top 7 Tage) – klar über Schnitt
 - 2026-11-17 – 2026-11-17-geht-beides-geschenke – T22 „Geht beides“ (Karussell) – alle 4 Kanäle – TikTok 42 (≈ 0,2× Schnitt), Threads 21, Facebook/Instagram ohne Zahl – unter Schnitt
 - 2026-11-18 – 2026-11-18-rechnungen-selbst – T20 „Manche Rechnungen sind nicht verhandelbar“ (Karussell) – alle 4 Kanäle – TikTok 261 (≈ 1,4× Schnitt), Threads 5, Facebook/Instagram ohne Zahl – leicht über Schnitt (nur TikTok)
