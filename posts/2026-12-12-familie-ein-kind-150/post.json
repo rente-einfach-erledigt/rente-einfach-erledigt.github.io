@@ -1,0 +1,66 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung",
+      "head": "1 Kind, 150 € im Monat: bis zu 840 € Zulage im Jahr.",
+      "body": "Familien, die jetzt rechnen, sind im Januar startklar.",
+      "swipe": true,
+      "theme": "gold"
+    },
+    {
+      "kick": "So setzt es sich zusammen",
+      "big": "bis zu 840 €",
+      "body": "Bis zu 540 € Grundzulage – voll ab 150 € Beitrag im Monat. Dazu bis zu 300 € Kinderzulage."
+    },
+    {
+      "persona": {
+        "name": "Nicole",
+        "alter": 37,
+        "kinder": [
+          9
+        ],
+        "beitrag": 150,
+        "rente": 67,
+        "job": "Bürokauffrau",
+        "figur": {
+          "haut": "hell",
+          "haar": "dutt",
+          "haarfarbe": "rot",
+          "kleidung": "gruen",
+          "brille": true,
+          "kinder": [
+            {
+              "haut": "hell",
+              "haar": "kurz",
+              "haarfarbe": "rot",
+              "kleidung": "blau"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kick": "Gut zu wissen",
+      "head": "Die Kinderzulage gibt es, solange Kindergeld fließt.",
+      "body": "Danach bleibt die Grundzulage."
+    },
+    {
+      "kick": "Weniger geht auch",
+      "head": "Volle Kinderzulage schon ab 25 € im Monat.",
+      "body": "Jeder Betrag ab 120 € im Jahr bringt Zulage."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "KIND",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "gold"
+    }
+  ]
+}

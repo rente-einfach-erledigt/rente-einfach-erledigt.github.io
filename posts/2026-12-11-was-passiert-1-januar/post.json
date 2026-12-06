@@ -1,0 +1,44 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung · Januar-Check 4/4",
+      "head": "Was passiert am 1. Januar wirklich?",
+      "body": "Wer es vorher weiß, ist startklar.",
+      "swipe": true,
+      "theme": "creme"
+    },
+    {
+      "kick": "1 · Start",
+      "head": "Zertifizierte Anbieter starten mit geförderten Depots.",
+      "body": "Das Zertifikat vergibt das Bundeszentralamt für Steuern."
+    },
+    {
+      "kick": "2 · Förderung",
+      "head": "Beiträge ab 2027 zählen für die Zulage.",
+      "body": "Für 2026 gibt es noch keine Zulage."
+    },
+    {
+      "kick": "3 · Geld",
+      "head": "Die Zulage kommt nachträglich.",
+      "body": "Dein Anbieter beantragt sie. Nachholen geht bis Ende 2029."
+    },
+    {
+      "kick": "4 · Später",
+      "head": "Das staatliche Standarddepot kommt erst später.",
+      "body": "Private Anbieter starten trotzdem am 1. Januar."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "START",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "creme"
+    }
+  ]
+}

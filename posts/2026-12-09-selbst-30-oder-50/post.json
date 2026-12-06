@@ -1,0 +1,68 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung",
+      "head": "Selbstständig mit 30 oder mit 50? Gleiche Zulage pro Jahr.",
+      "body": "Ab 2027 erstmals gefördert. Wer jetzt rechnet, ist im Januar startklar.",
+      "swipe": true,
+      "theme": "gold"
+    },
+    {
+      "persona": {
+        "name": "Lukas",
+        "alter": 30,
+        "kinder": [],
+        "beitrag": 100,
+        "rente": 67,
+        "job": "Selbstständiger Webdesigner",
+        "figur": {
+          "haut": "hell",
+          "haar": "seitenscheitel",
+          "haarfarbe": "blond",
+          "kleidung": "blau",
+          "brille": true
+        }
+      }
+    },
+    {
+      "persona": {
+        "name": "Benedikt",
+        "alter": 50,
+        "kinder": [],
+        "beitrag": 100,
+        "rente": 67,
+        "job": "Selbstständiger Dachdecker",
+        "figur": {
+          "haut": "mittel",
+          "haar": "kurz",
+          "haarfarbe": "grau",
+          "kleidung": "rot",
+          "bart": "voll"
+        }
+      }
+    },
+    {
+      "kick": "Der Unterschied",
+      "head": "Gleiche Zulage im Jahr. Andere Zahl an Jahren.",
+      "body": "Die Zulage hängt am Beitrag, nicht am Alter. Bis zur Rente zählt, wie viele Jahre du dabei bist."
+    },
+    {
+      "kick": "Gut zu wissen",
+      "head": "Bis zu 540 € Grundzulage im Jahr.",
+      "body": "Bei 150 € eigenem Beitrag im Monat. Mindestens 120 € im Jahr, sonst gibt es keine Zulage."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "SELBST",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "gold"
+    }
+  ]
+}

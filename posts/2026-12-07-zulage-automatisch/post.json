@@ -1,0 +1,44 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung · Januar-Check 1/4",
+      "head": "Kommt die Zulage 2027 automatisch? Nein.",
+      "body": "Wer das jetzt weiß, ist im Januar startklar.",
+      "swipe": true,
+      "theme": "gruen"
+    },
+    {
+      "kick": "So läuft es",
+      "head": "Dein Anbieter beantragt die Zulage für dich.",
+      "body": "Dafür gibst du ihm beim Abschluss eine Vollmacht."
+    },
+    {
+      "kick": "Einmal reicht",
+      "head": "Die Vollmacht gilt auch für die Folgejahre.",
+      "body": "Du musst nicht jedes Jahr neu beantragen."
+    },
+    {
+      "kick": "Wann kommt das Geld?",
+      "head": "Die Zulage fließt nachträglich ins Depot.",
+      "body": "Nicht sofort mit dem ersten Beitrag. Den Antrag für 2027 kann der Anbieter bis Ende 2029 stellen."
+    },
+    {
+      "kick": "Gut zu wissen",
+      "head": "Neues Kind, neuer Job, Heirat?",
+      "body": "Sag es deinem Anbieter. Dann stimmt die Zulage."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "DEPOT",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "gruen"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung · Januar-Check 2/4",
+      "head": "Kinderzulage ab 2027? Halte die Steuer-ID deines Kindes bereit.",
+      "body": "Familien, die das jetzt klären, sind im Januar startklar.",
+      "swipe": true,
+      "theme": "creme"
+    },
+    {
+      "kick": "Warum?",
+      "head": "Ohne Steuer-ID keine Kinderzulage.",
+      "body": "Dein Anbieter braucht sie für den Antrag – für jedes Kind."
+    },
+    {
+      "kick": "Wo finde ich sie?",
+      "head": "Im Brief vom Bundeszentralamt für Steuern nach der Geburt.",
+      "body": "Brief weg? Du kannst die Nummer beim Bundeszentralamt für Steuern neu anfordern."
+    },
+    {
+      "persona": {
+        "name": "Amira",
+        "alter": 31,
+        "kinder": [
+          1,
+          4
+        ],
+        "beitrag": 50,
+        "rente": 67,
+        "job": "Pflegehelferin",
+        "figur": {
+          "haut": "oliv",
+          "haar": "lang",
+          "haarfarbe": "schwarz",
+          "kleidung": "petrol",
+          "ohrringe": true,
+          "kinder": [
+            {
+              "haut": "oliv",
+              "haar": "kurz",
+              "haarfarbe": "schwarz",
+              "kleidung": "gold"
+            },
+            {
+              "haut": "oliv",
+              "haar": "zopf",
+              "haarfarbe": "schwarz",
+              "kleidung": "rot"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kick": "Gut zu wissen",
+      "head": "Bis zu 300 € pro Kind und Jahr.",
+      "body": "Solange Kindergeld fließt. Voll schon ab 25 € eigenem Beitrag im Monat."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "KIND",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "creme"
+    }
+  ]
+}

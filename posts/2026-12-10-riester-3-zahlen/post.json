@@ -1,0 +1,44 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung · Januar-Check 3/4",
+      "head": "Riester-Sparer: Schlag diese 3 Zahlen vor Januar nach.",
+      "body": "Wer sie kennt, entscheidet in Ruhe – und ist startklar.",
+      "swipe": true,
+      "theme": "gruen"
+    },
+    {
+      "kick": "1 · Garantiezins",
+      "head": "Wie hoch ist dein Garantiezins?",
+      "body": "Alte Verträge haben oft einen hohen. Im Depot gibt es keine Garantie."
+    },
+    {
+      "kick": "2 · Effektivkosten",
+      "head": "Was kostet dein Vertrag pro Jahr?",
+      "body": "Steht im Produktinformationsblatt. Zum Vergleich: Standarddepot höchstens 1 % im Jahr."
+    },
+    {
+      "kick": "3 · Auszahlungsbeginn",
+      "head": "Wann soll die Auszahlung starten?",
+      "body": "Läuft sie schon, ist kein Wechsel mehr möglich."
+    },
+    {
+      "kick": "Gut zu wissen",
+      "head": "Weiterlaufen lassen oder übertragen – beides geht.",
+      "body": "Beim Übertrag zahlst du keine Zulagen zurück. Kündigen mit Auszahlung aufs Konto kann die Förderung kosten."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "RIESTER",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "gruen"
+    }
+  ]
+}

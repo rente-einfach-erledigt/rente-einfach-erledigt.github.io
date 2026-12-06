@@ -1,0 +1,56 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung",
+      "head": "Riester: volle Zulage nur mit 4 Prozent? Im Depot zählt jeder Euro.",
+      "body": "Wer den Unterschied kennt, ist im Januar startklar.",
+      "swipe": true,
+      "theme": "creme"
+    },
+    {
+      "kick": "Bisher bei Riester",
+      "head": "Volle Zulage nur mit 4 Prozent vom Vorjahreseinkommen.",
+      "body": "Wer weniger zahlt, bekommt die Zulage nur anteilig."
+    },
+    {
+      "kick": "Ab 2027 im Depot",
+      "head": "Zulage pro eingezahltem Euro.",
+      "body": "50 Cent je Euro auf die ersten 360 € im Jahr, 25 Cent je Euro bis 1.800 €. Zusammen bis zu 540 €."
+    },
+    {
+      "persona": {
+        "name": "Frank",
+        "alter": 46,
+        "kinder": [],
+        "beitrag": 60,
+        "rente": 67,
+        "job": "Hausmeister, Riester seit 2010",
+        "figur": {
+          "haut": "braun",
+          "haar": "glatze",
+          "haarfarbe": "schwarz",
+          "kleidung": "grau",
+          "bart": "kurz"
+        }
+      }
+    },
+    {
+      "kick": "Gut zu wissen",
+      "head": "Dein Riester darf weiterlaufen.",
+      "body": "Ein Wechsel ist freiwillig – ohne bisherige Zulagen zurückzuzahlen."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "RIESTER",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "creme"
+    }
+  ]
+}
