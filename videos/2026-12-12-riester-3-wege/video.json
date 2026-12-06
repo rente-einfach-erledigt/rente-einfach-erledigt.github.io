@@ -1,0 +1,58 @@
+{
+ "zielgruppe": "riester",
+ "wort": "RIESTER",
+ "scenes": [
+  {
+   "type": "hook",
+   "kick": "RIESTER 40+ · DEIN VORSPRUNG",
+   "text": "Riester seit\nJahren?\n*Du hast\n3 Wege.*"
+  },
+  {
+   "type": "list",
+   "title": "3 Wege ab 2027",
+   "dur": 5.5,
+   "items": [
+    "1 · *Weiterlaufen* lassen\nwie bisher",
+    "2 · *Ruhen* lassen –\nbeitragsfrei",
+    "3 · Ins Depot *wechseln* –\nFörderung bleibt"
+   ]
+  },
+  {
+   "type": "myth",
+   "myth": "Am besten kündige ich einfach.",
+   "fact": "Vorsicht: Kündigen\nkann Förderung kosten.\nWechseln nicht."
+  },
+  {
+   "type": "persona",
+   "name": "Sabine",
+   "alter": 50,
+   "kinder": [
+    16
+   ],
+   "beitrag": 130,
+   "rente": 67,
+   "job": "Riester seit 2010",
+   "figur": {
+    "haut": "oliv",
+    "haar": "kurz",
+    "haarfarbe": "grau",
+    "kleidung": "lila",
+    "brille": true,
+    "ohrringe": true,
+    "kinder": [
+     {
+      "haut": "oliv",
+      "haar": "lang",
+      "haarfarbe": "schwarz",
+      "kleidung": "gruen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "cta",
+   "kick": "SICHERE DIR DEN VORSPRUNG",
+   "text": "In Ruhe vergleichen –\n*vor dem Januar-Ansturm.*"
+  }
+ ]
+}

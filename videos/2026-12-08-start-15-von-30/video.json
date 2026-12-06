@@ -1,0 +1,52 @@
+{
+ "zielgruppe": "einsteiger",
+ "wort": "START",
+ "scenes": [
+  {
+   "type": "hook",
+   "kick": "UNTER 25 · DEIN VORSPRUNG",
+   "text": "30 € von dir.\n*Bis zu 15 €\nvom Staat.*"
+  },
+  {
+   "type": "bars",
+   "title": "Ab 2027 · pro Monat",
+   "items": [
+    {
+     "label": "Du zahlst",
+     "value": 30
+    },
+    {
+     "label": "Staat: bis zu",
+     "value": 15,
+     "gold": true
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kick": "SO RECHNET DIE ZULAGE",
+   "text": "Auf die ersten 360 € im Jahr:\n*50 Cent pro Euro.*\nUnter 25: einmalig\nbis zu 200 € Bonus."
+  },
+  {
+   "type": "persona",
+   "name": "Noah",
+   "alter": 18,
+   "kinder": [],
+   "beitrag": 30,
+   "rente": 67,
+   "job": "Azubi Pflegefachmann",
+   "figur": {
+    "haut": "dunkel",
+    "haar": "locken",
+    "haarfarbe": "schwarz",
+    "kleidung": "petrol",
+    "brille": false
+   }
+  },
+  {
+   "type": "cta",
+   "kick": "SICHERE DIR DEN VORSPRUNG",
+   "text": "Jetzt ausrechnen.\n*Am 1. Januar startklar.*"
+  }
+ ]
+}

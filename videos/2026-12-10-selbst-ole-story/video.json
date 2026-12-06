@@ -1,0 +1,15 @@
+{
+ "zielgruppe": "selbststaendige",
+ "wort": "SELBST",
+ "scenes": [
+  {"type": "hook", "kick": "SELBSTSTÄNDIG · DEIN VORSPRUNG", "text": "Selbstständig?\nRente ist\n*dein Problem.*\nBis jetzt."},
+  {"type": "story", "name": "Ole, 34", "rolle": "Freier Kameramann",
+   "zitat": "Ich dachte, Zulagen gibt's nur für Angestellte. *Ab 2027 bin ich auch dabei.*",
+   "figur": {"haut": "hell", "haar": "seitenscheitel", "haarfarbe": "rot", "kleidung": "senf", "brille": true, "bart": "kurz"}},
+  {"type": "counter", "label": "Grundzulage ab 2027", "pre": "bis zu", "value": 540, "unit": "€", "sub": "im Jahr · auch für Selbstständige"},
+  {"type": "persona", "name": "Ole", "alter": 34, "kinder": [], "beitrag": 80, "rente": 67,
+   "job": "Freier Kameramann",
+   "figur": {"haut": "hell", "haar": "seitenscheitel", "haarfarbe": "rot", "kleidung": "senf", "brille": true, "bart": "kurz"}},
+  {"type": "cta", "kick": "SICHERE DIR DEN VORSPRUNG", "text": "Jetzt rechnen –\n*im Januar startklar,\nvor dem Ansturm.*"}
+ ]
+}

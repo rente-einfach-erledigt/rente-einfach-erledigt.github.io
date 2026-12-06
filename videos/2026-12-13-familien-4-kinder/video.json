@@ -1,0 +1,78 @@
+{
+ "zielgruppe": "familien",
+ "wort": "KIND",
+ "scenes": [
+  {
+   "type": "hook",
+   "kick": "FAMILIEN · DEIN VORSPRUNG",
+   "text": "4 Kinder.\n100 € im Monat.\n*Der Staat kann\nmehr drauflegen,\nals du zahlst.*"
+  },
+  {
+   "type": "persona",
+   "name": "Daniel",
+   "alter": 40,
+   "kinder": [
+    2,
+    5,
+    8,
+    11
+   ],
+   "beitrag": 100,
+   "rente": 67,
+   "job": "Krankenpfleger, 4 Kinder",
+   "figur": {
+    "haut": "braun",
+    "haar": "kurz",
+    "haarfarbe": "schwarz",
+    "kleidung": "blau",
+    "bart": "voll",
+    "brille": false,
+    "kinder": [
+     {
+      "haut": "braun",
+      "haar": "zopf",
+      "haarfarbe": "schwarz",
+      "kleidung": "gold"
+     },
+     {
+      "haut": "braun",
+      "haar": "kurz",
+      "haarfarbe": "schwarz",
+      "kleidung": "rot"
+     },
+     {
+      "haut": "braun",
+      "haar": "locken",
+      "haarfarbe": "schwarz",
+      "kleidung": "gruen"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bars",
+   "title": "2027 · 100 € im Monat",
+   "items": [
+    {
+     "label": "Daniel zahlt",
+     "value": 1200
+    },
+    {
+     "label": "Staat: bis zu",
+     "value": 1590,
+     "gold": true
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kick": "WARUM SO VIEL?",
+   "text": "Pro Kind bis zu 300 €\nim Jahr – *solange es\nKindergeld gibt.*"
+  },
+  {
+   "type": "cta",
+   "kick": "SICHERE DIR DEN VORSPRUNG",
+   "text": "Jetzt rechnen.\n*Im Januar startklar –\nmit der ganzen Familie.*"
+  }
+ ]
+}
