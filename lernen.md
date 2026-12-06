@@ -48,6 +48,13 @@ Der Wochen-Agent liest sie, bevor er neue Posts plant.
 - 2026-11-20 – Kinder schon Teenager – Kinderzulage solange Kindergeld, Beispiel Tanja, 45, Pflegefachfrau, 2 Kinder (12, 16), 75 € – KIND
 - 2026-11-21 – Klartext 3/3: Wie wird ausgezahlt? (65–70, bis zu 30 % Einmalbetrag, Auszahlungsplan bis 85) – START
 - 2026-11-22 – Rente: Was ist fix – was ist offen? (AVD-Start fix, Rentenreform/Rentenerhöhung offen) – RIESTER
+- 2026-12-07 – Januar-Check 1/4: Kommt die Zulage automatisch? Nein – Anbieter beantragt per Vollmacht – DEPOT
+- 2026-12-08 – Januar-Check 2/4: Steuer-ID des Kindes bereithalten, Beispiel Amira, 31, Pflegehelferin, 2 Kinder, 50 € – KIND
+- 2026-12-09 – Selbstständig mit 30 oder 50? Gleiche Zulage pro Jahr, Vergleich Lukas, 30, Webdesigner vs. Benedikt, 50, Dachdecker, je 100 € – SELBST
+- 2026-12-10 – Januar-Check 3/4: 3 Zahlen im Riester-Vertrag (Garantiezins, Effektivkosten, Auszahlungsbeginn) – RIESTER
+- 2026-12-11 – Januar-Check 4/4: Was passiert am 1. Januar wirklich? – START
+- 2026-12-12 – 1 Kind, 150 €: bis zu 840 € Zulage im Jahr, Beispiel Nicole, 37, Bürokauffrau, 1 Kind (9) – KIND
+- 2026-12-13 – Riester: volle Zulage nur mit 4 Prozent – im Depot zählt jeder Euro, Beispiel Frank, 46, Hausmeister, 60 € – RIESTER
 - 2026-11-03 – Video – Riester-Sparer 40+ – Gabi, 57, Arzthelferin, Riester seit 2005, 120 € (myth + text + persona, Trend-Test T7) – Hook: „Rentenstreit in Berlin. Was heißt das für deinen Riester?“ (Anlass/Frage) – RIESTER
 - 2026-11-05 – Video – Familien – Markus, 43, alleinerziehend, Kfz-Mechatroniker, 2 Kinder (7, 11), 100 € (bars + story + persona) – Hook: „Papa, 2 Kinder, 100 € Beitrag. Bis zu 990 € vom Staat.“ (Persona-Story) – KIND
 - 2026-11-07 – Video – Selbstständige – Svenja, 46, freie Übersetzerin, 125 € (3× text-Frage + persona, Trend-Test T6) – Hook: „3 Fragen zum Depot. Antwort in einem Wort.“ (Frage) – SELBST
