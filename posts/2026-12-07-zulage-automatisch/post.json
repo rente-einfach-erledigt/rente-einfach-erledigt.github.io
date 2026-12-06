@@ -5,7 +5,7 @@
       "head": "Kommt die Zulage 2027 automatisch? Nein.",
       "body": "Wer das jetzt weiß, ist im Januar startklar.",
       "swipe": true,
-      "theme": "gruen"
+      "theme": "gold"
     },
     {
       "kick": "So läuft es",
@@ -38,7 +38,7 @@
       "big": "DEPOT",
       "cta": true,
       "body": "und du bekommst den Link per DM.",
-      "theme": "gruen"
+      "theme": "gold"
     }
   ]
 }
