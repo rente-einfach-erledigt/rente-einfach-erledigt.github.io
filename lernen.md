@@ -72,6 +72,10 @@ Der Wochen-Agent liest sie, bevor er neue Posts plant.
 - 2026-12-03 – Video – Riester-Sparer 40+ – Thomas, 53, Fachlagerist, Riester seit 2008, 110 € (hook + list Rangliste + bars + persona, Trend-Test T27) – Hook: „3 Dinge ändern sich 2027 für dich. Nr. 1 ist die größte.“ (Rangliste/Frage) – RIESTER
 - 2026-12-05 – Video – Familien – Nadine, 36, Zahnmed. Fachangestellte, 1 Kind (5), 50 € (hook + counter Frühstartrente + persona + myth, Trend-Test T25) – Hook: „Dein Kind wird 6? Der Staat zahlt 10 € im Monat ein.“ (Alter/Anlass) – KIND
 - 2026-12-06 – Video – Selbstständige – Marlene, 44, selbstständige Gärtnerin, 150 € (hook + text-Rechnung + bars + persona, Trend-Test T30) – Hook: „Zulage bis zu 540 €? Rund 35 € pro Woche.“ (überraschende Zahl) – SELBST
+- 2026-12-08 – Video – Einsteiger unter 25 – Noah, 18, Azubi Pflegefachmann, 30 € (hook + bars Monat + text Rechenregel + persona) – Hook: „30 € von dir. Bis zu 15 € vom Staat.“ (überraschende Zahl) – START
+- 2026-12-10 – Video – Selbstständige – Ole, 34, freier Kameramann, 80 € (hook + story + counter + persona) – Hook: „Selbstständig? Rente ist dein Problem. Bis jetzt.“ (Irrtum/Persona-Story) – SELBST
+- 2026-12-12 – Video – Riester-Sparer 40+ – Sabine, 50, Riester seit 2010, 1 Kind (16), 130 € (hook + list 3 Wege + myth Kündigen + persona) – Hook: „Riester seit Jahren? Du hast 3 Wege.“ (Frage) – RIESTER
+- 2026-12-13 – Video – Familien – Daniel, 40, Krankenpfleger, 4 Kinder (2, 5, 8, 11), 100 € (hook + persona + bars + text) – Hook: „4 Kinder. 100 € im Monat. Der Staat kann mehr drauflegen, als du zahlst.“ (Vorher/Nachher-Rechnung) – KIND
 
 ## Erkenntnisse
 ### Woche bis 2026-12-04
