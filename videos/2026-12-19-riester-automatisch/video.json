@@ -1,0 +1,43 @@
+{
+ "zielgruppe": "riester",
+ "wort": "RIESTER",
+ "scenes": [
+  {
+   "type": "hook",
+   "kick": "RIESTER · DEIN VORSPRUNG",
+   "text": "1. Januar:\nWird dein Riester\n*automatisch\numgestellt?*"
+  },
+  {
+   "type": "myth",
+   "myth": "Am 1. Januar ändert sich mein Riester von selbst.",
+   "fact": "Nein. Er läuft weiter wie bisher. Wechseln geht nur, wenn du willst – und ist endgültig."
+  },
+  {
+   "type": "text",
+   "kick": "DEIN VORSPRUNG",
+   "text": "Du rechnest jetzt\nin Ruhe –\n*und entscheidest,\nwenn alle anderen\nerst anfangen.*"
+  },
+  {
+   "type": "persona",
+   "name": "Birgit",
+   "alter": 55,
+   "kinder": [],
+   "beitrag": 120,
+   "rente": 67,
+   "job": "Riester seit 2006",
+   "figur": {
+    "haut": "hell",
+    "haar": "dutt",
+    "haarfarbe": "grau",
+    "kleidung": "petrol",
+    "brille": true,
+    "ohrringe": true
+   }
+  },
+  {
+   "type": "cta",
+   "kick": "SICHERE DIR DEN VORSPRUNG",
+   "text": "Vergleich jetzt rechnen –\n*im Januar startklar.*"
+  }
+ ]
+}

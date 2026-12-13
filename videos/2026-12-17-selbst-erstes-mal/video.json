@@ -1,0 +1,46 @@
+{
+ "zielgruppe": "selbststaendige",
+ "wort": "SELBST",
+ "scenes": [
+  {
+   "type": "hook",
+   "kick": "SELBSTSTÄNDIG · DEIN VORSPRUNG",
+   "text": "Am 1. Januar passiert\nfür Selbstständige\n*etwas zum\nersten Mal.*"
+  },
+  {
+   "type": "text",
+   "kick": "BISHER",
+   "text": "Keine Riester-Zulage\nfür die meisten\nSelbstständigen.\n*Das ändert sich jetzt.*"
+  },
+  {
+   "type": "counter",
+   "label": "Grundzulage ab 2027",
+   "pre": "bis zu",
+   "value": 540,
+   "unit": "€",
+   "sub": "im Jahr · erstmals für Selbstständige"
+  },
+  {
+   "type": "persona",
+   "name": "Kemal",
+   "alter": 48,
+   "kinder": [],
+   "beitrag": 120,
+   "rente": 67,
+   "job": "Selbstständiger Fliesenleger",
+   "figur": {
+    "haut": "mittel",
+    "haar": "kurz",
+    "haarfarbe": "grau",
+    "kleidung": "blau",
+    "bart": "voll",
+    "brille": false
+   }
+  },
+  {
+   "type": "cta",
+   "kick": "SICHERE DIR DEN VORSPRUNG",
+   "text": "Jetzt rechnen –\n*im Januar startklar,\nvor dem Ansturm.*"
+  }
+ ]
+}

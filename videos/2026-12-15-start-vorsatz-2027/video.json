@@ -1,0 +1,13 @@
+{
+ "zielgruppe": "einsteiger",
+ "wort": "START",
+ "scenes": [
+  {"type": "hook", "kick": "UNTER 25 · DEIN VORSPRUNG", "text": "Vorsatz für 2027:\nendlich sparen?\n*Diesmal spart\nder Staat mit.*"},
+  {"type": "myth", "myth": "40 € im Monat? Lohnt sich doch nicht.", "fact": "Doch. Ab 10 € im Monat gibt's Zulage – 50 Cent je Euro bis 360 € im Jahr."},
+  {"type": "persona", "name": "Jule", "alter": 21, "kinder": [], "beitrag": 40, "rente": 67,
+   "job": "Mediengestalterin im 1. Job",
+   "figur": {"haut": "oliv", "haar": "locken", "haarfarbe": "braun", "kleidung": "lila", "brille": true, "ohrringe": true}},
+  {"type": "text", "kick": "AB 1. JANUAR", "text": "Dann können alle starten.\n*Du hast deinen Plan\nschon fertig.*"},
+  {"type": "cta", "kick": "SICHERE DIR DEN VORSPRUNG", "text": "Jetzt rechnen –\n*am 1. Januar\nstartklar.*"}
+ ]
+}

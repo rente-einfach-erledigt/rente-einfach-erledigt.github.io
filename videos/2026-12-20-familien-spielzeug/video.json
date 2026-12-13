@@ -1,0 +1,76 @@
+{
+ "zielgruppe": "familien",
+ "wort": "KIND",
+ "scenes": [
+  {
+   "type": "hook",
+   "kick": "FAMILIEN · DEIN VORSPRUNG",
+   "text": "Spielzeug hält\nein Jahr.\n*Die Kinderzulage\nkommt jedes Jahr.*"
+  },
+  {
+   "type": "bars",
+   "title": "2027 · 60 € im Monat",
+   "items": [
+    {
+     "label": "Elif zahlt",
+     "value": 720
+    },
+    {
+     "label": "Staat: bis zu",
+     "value": 1170,
+     "gold": true
+    }
+   ]
+  },
+  {
+   "type": "persona",
+   "name": "Elif",
+   "alter": 31,
+   "kinder": [
+    1,
+    3,
+    6
+   ],
+   "beitrag": 60,
+   "rente": 67,
+   "job": "Physiotherapeutin",
+   "figur": {
+    "haut": "oliv",
+    "haar": "lang",
+    "haarfarbe": "schwarz",
+    "kleidung": "gold",
+    "ohrringe": true,
+    "kinder": [
+     {
+      "haut": "oliv",
+      "haar": "kurz",
+      "haarfarbe": "schwarz",
+      "kleidung": "rot"
+     },
+     {
+      "haut": "oliv",
+      "haar": "zopf",
+      "haarfarbe": "schwarz",
+      "kleidung": "gruen"
+     },
+     {
+      "haut": "oliv",
+      "haar": "locken",
+      "haarfarbe": "braun",
+      "kleidung": "blau"
+     }
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "kick": "PRO KIND",
+   "text": "Bis zu 300 € im Jahr,\n*solange es\nKindergeld gibt.*"
+  },
+  {
+   "type": "cta",
+   "kick": "SICHERE DIR DEN VORSPRUNG",
+   "text": "Jetzt rechnen –\n*ab 1. Januar\nseid ihr startklar.*"
+  }
+ ]
+}
