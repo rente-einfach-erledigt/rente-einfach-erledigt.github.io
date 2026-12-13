@@ -1,0 +1,73 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung",
+      "head": "Teilzeit? Die Zulage fragt nicht nach deinem Gehalt.",
+      "body": "Familien, die jetzt rechnen, sind im Januar startklar.",
+      "swipe": true,
+      "theme": "gruen"
+    },
+    {
+      "kick": "Ab 2027",
+      "head": "Zulage pro eingezahltem Euro.",
+      "body": "Egal ob Vollzeit oder Teilzeit. Für die Zulage mindestens 120 € im Jahr, also ab 10 € im Monat."
+    },
+    {
+      "kick": "Plus für Kinder",
+      "head": "Bis zu 300 € pro Kind und Jahr.",
+      "body": "Je eingezahltem Euro bis zu 1 € Kinderzulage – solange Kindergeld fließt."
+    },
+    {
+      "persona": {
+        "name": "Anja",
+        "alter": 34,
+        "kinder": [
+          4,
+          7
+        ],
+        "beitrag": 75,
+        "rente": 67,
+        "job": "Kassiererin, Teilzeit",
+        "figur": {
+          "haut": "dunkel",
+          "haar": "locken",
+          "haarfarbe": "schwarz",
+          "kleidung": "rot",
+          "ohrringe": true,
+          "kinder": [
+            {
+              "haut": "dunkel",
+              "haar": "zopf",
+              "haarfarbe": "schwarz",
+              "kleidung": "gold"
+            },
+            {
+              "haut": "dunkel",
+              "haar": "kurz",
+              "haarfarbe": "schwarz",
+              "kleidung": "blau"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kick": "Gut zu wissen",
+      "head": "Du bestimmst den Beitrag.",
+      "body": "Für die Zulage brauchst du mindestens 120 € im Jahr. Mehr ist freiwillig."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "KIND",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "gruen"
+    }
+  ]
+}

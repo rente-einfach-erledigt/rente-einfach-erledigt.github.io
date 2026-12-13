@@ -1,0 +1,44 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung",
+      "head": "„Kostenlos“? 3 Fragen, bevor du Depots vergleichst.",
+      "body": "Wer jetzt vergleicht, ist im Januar startklar.",
+      "swipe": true,
+      "theme": "gruen"
+    },
+    {
+      "kick": "Frage 1",
+      "head": "Wie hoch sind die Effektivkosten?",
+      "body": "Sie zeigen alle Kosten zusammen. Beim Standarddepot höchstens 1 % im Jahr."
+    },
+    {
+      "kick": "Frage 2",
+      "head": "Wie lange gilt „gratis“?",
+      "body": "Manche Angebote sind nur ein paar Jahre kostenlos. Danach zählt der normale Preis."
+    },
+    {
+      "kick": "Frage 3",
+      "head": "Was kostet ein späterer Wechsel?",
+      "body": "Beim Anbieterwechsel können alter und neuer Anbieter je bis zu 150 € verlangen."
+    },
+    {
+      "kick": "Gut zu wissen",
+      "head": "Günstig allein reicht nicht.",
+      "body": "Schau auch auf Fondsauswahl und Auszahlung. Vergleichen heißt: alles ansehen."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "DEPOT",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "gruen"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung",
+      "head": "Kein Chef, keine Lohnabrechnung. Wie kommt die Zulage aufs Depot?",
+      "body": "Ab 1. Januar · Teil 2/4. Wer es jetzt weiß, ist startklar.",
+      "swipe": true,
+      "theme": "gold"
+    },
+    {
+      "kick": "Ab 2027",
+      "head": "Selbstständige sind erstmals förderberechtigt.",
+      "body": "Bis zu 540 € Grundzulage im Jahr – wie Angestellte."
+    },
+    {
+      "kick": "Schritt 1",
+      "head": "Du zahlst selbst ein.",
+      "body": "Zum Beispiel per Dauerauftrag. Für die Zulage mindestens 120 € im Jahr, also ab 10 € im Monat."
+    },
+    {
+      "kick": "Schritt 2",
+      "head": "Der Anbieter beantragt die Zulage.",
+      "body": "Dafür gibst du ihm eine Vollmacht. Die Zulage fließt dann direkt ins Depot."
+    },
+    {
+      "persona": {
+        "name": "Jan",
+        "alter": 42,
+        "kinder": [],
+        "beitrag": 75,
+        "rente": 67,
+        "job": "freier Tontechniker",
+        "figur": {
+          "haut": "oliv",
+          "haar": "locken",
+          "haarfarbe": "schwarz",
+          "kleidung": "blau",
+          "bart": "voll",
+          "brille": true
+        }
+      }
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "SELBST",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "gold"
+    }
+  ]
+}

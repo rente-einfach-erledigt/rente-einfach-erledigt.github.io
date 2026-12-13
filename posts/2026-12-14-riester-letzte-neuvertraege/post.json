@@ -1,0 +1,44 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung",
+      "head": "Ab 1. Januar keine neuen Riester-Verträge mehr. Und deiner?",
+      "body": "Ab 1. Januar · Teil 1/4. Wer das jetzt weiß, ist startklar.",
+      "swipe": true,
+      "theme": "gruen"
+    },
+    {
+      "kick": "Ab 1. Januar 2027",
+      "head": "Neue Riester-Verträge nach altem Modell gibt es nicht mehr.",
+      "body": "Wer noch einen will, muss ihn 2026 abschließen."
+    },
+    {
+      "kick": "Dein Vertrag",
+      "head": "Bestehende Riester-Verträge laufen weiter.",
+      "body": "Keine Zwangskündigung. Deine bisherige Förderung bleibt."
+    },
+    {
+      "kick": "Deine 3 Wege",
+      "head": "Weiterlaufen. Umstellen. Übertragen.",
+      "body": "Wie bisher weiterlaufen, ins neue Förderrecht umstellen oder das Guthaben ins Altersvorsorgedepot übertragen."
+    },
+    {
+      "kick": "Gut zu wissen",
+      "head": "Ein Wechsel ist endgültig.",
+      "body": "Zurück ins alte Riester-Modell geht danach nicht. Kündigen kann Förderung kosten – also in Ruhe prüfen."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "RIESTER",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "gruen"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung",
+      "head": "Riester oder Altersvorsorgedepot? 4 Unterschiede auf einen Blick.",
+      "body": "Ab 1. Januar · Teil 3/4. Wer sie kennt, entscheidet in Ruhe.",
+      "swipe": true,
+      "theme": "creme"
+    },
+    {
+      "kick": "1 · Zulage",
+      "head": "Riester: volle Zulage nur mit 4 %. Depot: Zulage je Euro.",
+      "body": "Im Depot bis zu 50 Cent je eingezahltem Euro, zusammen bis zu 540 € im Jahr."
+    },
+    {
+      "kick": "2 · Garantie",
+      "head": "Riester: Beiträge garantiert. Depot: keine Garantie.",
+      "body": "Dafür freiere Fondsauswahl. Der Wert kann schwanken."
+    },
+    {
+      "kick": "3 · Kosten",
+      "head": "Standarddepot: höchstens 1 % Effektivkosten im Jahr.",
+      "body": "Für Riester-Verträge gab es keinen gesetzlichen Kostendeckel."
+    },
+    {
+      "kick": "4 · Auszahlung",
+      "head": "Depot: frühestens ab 65.",
+      "body": "Lebenslange Rente oder Auszahlplan bis mindestens 85, bis zu 30 % auf einmal. Neuere Riester-Verträge: ab 62."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "RIESTER",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "creme"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung",
+      "head": "4 Zahlen für 2027. Speichern und startklar sein.",
+      "body": "Ab 1. Januar · Teil 4/4.",
+      "swipe": true,
+      "theme": "creme"
+    },
+    {
+      "kick": "Zahl 1",
+      "big": "bis zu 540 €",
+      "head": "Grundzulage im Jahr.",
+      "body": "50 Cent je Euro auf die ersten 360 €, 25 Cent je Euro bis 1.800 €."
+    },
+    {
+      "kick": "Zahl 2",
+      "big": "bis zu 300 €",
+      "head": "Kinderzulage pro Kind und Jahr.",
+      "body": "Solange du für das Kind Kindergeld bekommst."
+    },
+    {
+      "kick": "Zahl 3",
+      "big": "200 €",
+      "head": "Einmaliger Bonus für Einsteiger.",
+      "body": "Wenn du den ersten Vertrag vor deinem 25. Geburtstag abschließt."
+    },
+    {
+      "kick": "Zahl 4",
+      "big": "1 %",
+      "head": "Kostendeckel im Standarddepot.",
+      "body": "Höchstens 1 % Effektivkosten pro Jahr."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "START",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "creme"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slides": [
+    {
+      "kick": "Dein Vorsprung",
+      "head": "Dein Kind ist erst 1? Dann zählt jedes Jahr Kinderzulage.",
+      "body": "Familien, die jetzt rechnen, sind im Januar startklar.",
+      "swipe": true,
+      "theme": "creme"
+    },
+    {
+      "kick": "Kinderzulage ab 2027",
+      "head": "Bis zu 300 € pro Kind und Jahr.",
+      "body": "Solange du für das Kind Kindergeld bekommst."
+    },
+    {
+      "kick": "Je früher, desto länger",
+      "head": "Kleines Kind = viele Jahre Kinderzulage.",
+      "body": "Bei einem Kleinkind sind das viele Jahre. Bei einem Teenager nur noch wenige."
+    },
+    {
+      "persona": {
+        "name": "Sarah",
+        "alter": 28,
+        "kinder": [
+          1
+        ],
+        "beitrag": 50,
+        "rente": 67,
+        "job": "Bäckereifachverkäuferin",
+        "figur": {
+          "haut": "hell",
+          "haar": "zopf",
+          "haarfarbe": "rot",
+          "kleidung": "gruen",
+          "ohrringe": true,
+          "kinder": [
+            {
+              "haut": "hell",
+              "haar": "kurz",
+              "haarfarbe": "rot",
+              "kleidung": "gold"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kick": "So rechnet die Zulage",
+      "head": "50 € im Monat: bis zu 540 € Zulage im Jahr.",
+      "body": "Bis zu 240 € Grundzulage plus bis zu 300 € Kinderzulage."
+    },
+    {
+      "kick": "Wichtig",
+      "head": "Keine Beitragsgarantie.",
+      "body": "Der Wert kann schwanken – nach oben wie nach unten. Keine Anlageberatung."
+    },
+    {
+      "kick": "Sichere dir den Vorsprung",
+      "pre": "Kommentiere",
+      "big": "KIND",
+      "cta": true,
+      "body": "und du bekommst den Link per DM.",
+      "theme": "creme"
+    }
+  ]
+}
