@@ -55,6 +55,13 @@ Der Wochen-Agent liest sie, bevor er neue Posts plant.
 - 2026-12-11 – Januar-Check 4/4: Was passiert am 1. Januar wirklich? – START
 - 2026-12-12 – 1 Kind, 150 €: bis zu 840 € Zulage im Jahr, Beispiel Nicole, 37, Bürokauffrau, 1 Kind (9) – KIND
 - 2026-12-13 – Riester: volle Zulage nur mit 4 Prozent – im Depot zählt jeder Euro, Beispiel Frank, 46, Hausmeister, 60 € – RIESTER
+- 2026-12-14 – Ab 1. Januar 1/4: Keine neuen Riester-Verträge mehr – deiner läuft weiter (3 Wege, Wechsel endgültig) – RIESTER
+- 2026-12-15 – Kind erst 1? Je jünger, desto mehr Jahre Kinderzulage, Beispiel Sarah, 28, Bäckereifachverkäuferin, 1 Kind (1), 50 € – KIND
+- 2026-12-16 – Ab 1. Januar 2/4: Selbstständig ohne Lohnabrechnung – so kommt die Zulage aufs Depot, Beispiel Jan, 42, freier Tontechniker, 75 € – SELBST
+- 2026-12-17 – „Kostenlos“? 3 Fragen vor dem Depot-Vergleich (Effektivkosten, Gratis-Dauer, Wechselkosten) – DEPOT
+- 2026-12-18 – Ab 1. Januar 3/4: Riester oder Altersvorsorgedepot? 4 Unterschiede (Zulage, Garantie, Kosten, Auszahlung) – RIESTER
+- 2026-12-19 – Teilzeit? Zulage fragt nicht nach dem Gehalt, Beispiel Anja, 34, Kassiererin (Teilzeit), 2 Kinder (4, 7), 75 € – KIND
+- 2026-12-20 – Ab 1. Januar 4/4: 4 Zahlen für 2027 (540 €, 300 €, 200 €, 1 %) – START
 - 2026-11-03 – Video – Riester-Sparer 40+ – Gabi, 57, Arzthelferin, Riester seit 2005, 120 € (myth + text + persona, Trend-Test T7) – Hook: „Rentenstreit in Berlin. Was heißt das für deinen Riester?“ (Anlass/Frage) – RIESTER
 - 2026-11-05 – Video – Familien – Markus, 43, alleinerziehend, Kfz-Mechatroniker, 2 Kinder (7, 11), 100 € (bars + story + persona) – Hook: „Papa, 2 Kinder, 100 € Beitrag. Bis zu 990 € vom Staat.“ (Persona-Story) – KIND
 - 2026-11-07 – Video – Selbstständige – Svenja, 46, freie Übersetzerin, 125 € (3× text-Frage + persona, Trend-Test T6) – Hook: „3 Fragen zum Depot. Antwort in einem Wort.“ (Frage) – SELBST
@@ -78,6 +85,7 @@ Der Wochen-Agent liest sie, bevor er neue Posts plant.
 - 2026-12-13 – Video – Familien – Daniel, 40, Krankenpfleger, 4 Kinder (2, 5, 8, 11), 100 € (hook + persona + bars + text) – Hook: „4 Kinder. 100 € im Monat. Der Staat kann mehr drauflegen, als du zahlst.“ (Vorher/Nachher-Rechnung) – KIND
 
 ## Erkenntnisse
+- 2026-12-13 (Wochen-Agent, Quellen asscompact 07.12.2026, finanznachrichten 04.12.2026, cash-online 17./20.11.2026): Helvetia kündigt „Helvetia Best Invest Altersvorsorgedepot“ (Versicherungslösung) neben AVD Standard/Premium mit Xaver und Oddo BHF an – über 100 Fonds + Strategiefonds, bei längeren Laufzeiten teils unter 1 % Effektivkosten, Start „in Kürze“ (kein Datum, keine Abschließbarkeit vor 01.01.2027 genannt). Riester-Wechsel ins neue Recht ist endgültig; neue Riester-Verträge nach altem Modell nur noch 2026; Anbieterwechsel: alter und neuer Anbieter je max. 150 € Pauschale. Fakten in marke.md (540/300/200/1 %) unverändert bestätigt.
 ### Woche bis 2026-12-04
 - Keine Auswertung möglich: iHatePosting ist abgemeldet (seit ca. 26.11.) – keine Reichweite, Follower oder Post-Zahlen. Letzte belastbare Zahlen bleiben Stand 23.11. (trends.md „Eigene Zahlen“).
 - Weiter machen (gilt bis neue Zahlen da sind): Persona-/Anlass-Video mit Zahl-Hook (T8) bleibt Standard in allen 4 Zielgruppen.
